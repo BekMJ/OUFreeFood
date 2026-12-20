@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-19T22:28:30.783Z",
+  "fetchedAt": "2026-12-20T01:22:54.213Z",
   "source": {
     "name": "OU Engage",
     "feedUrl": "https://ou.campuslabs.com/engage/events.rss",
     "baseUrl": "https://ou.campuslabs.com/engage/",
-    "feedTitle": "The University of Oklahoma Public Events occurring between Saturday, December 19, 2026 4:26 PM CST and Monday, March 29, 2027 5:26 PM CDT",
-    "feedLastBuildDate": "Sat, 19 Dec 2026 22:26:27 GMT"
+    "feedTitle": "The University of Oklahoma Public Events occurring between Saturday, December 19, 2026 7:20 PM CST and Monday, March 29, 2027 8:20 PM CDT",
+    "feedLastBuildDate": "Sun, 20 Dec 2026 01:20:09 GMT"
   },
   "classifier": {
     "version": 4,
@@ -21,7 +21,7 @@
     ]
   },
   "crawl": {
-    "fetchedAt": "2026-12-19T22:28:30.783Z",
+    "fetchedAt": "2026-12-20T01:22:54.213Z",
     "discoveryMode": "rss-feed",
     "baseUrl": "https://ou.campuslabs.com/engage/",
     "feedUrl": "https://ou.campuslabs.com/engage/events.rss",
