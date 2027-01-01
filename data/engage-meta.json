@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T09:34:52.571Z",
+  "fetchedAt": "2027-01-01T18:02:29.215Z",
   "source": {
     "name": "OU Engage",
     "feedUrl": "https://ou.campuslabs.com/engage/events.rss",
     "baseUrl": "https://ou.campuslabs.com/engage/",
-    "feedTitle": "The University of Oklahoma Public Events occurring between Friday, January 1, 2027 3:34 AM CST and Sunday, April 11, 2027 4:34 AM CDT",
-    "feedLastBuildDate": "Fri, 01 Jan 2027 09:34:52 GMT"
+    "feedTitle": "The University of Oklahoma Public Events occurring between Friday, January 1, 2027 12:02 PM CST and Sunday, April 11, 2027 1:02 PM CDT",
+    "feedLastBuildDate": "Fri, 01 Jan 2027 18:02:29 GMT"
   },
   "classifier": {
     "version": 4,
@@ -21,7 +21,7 @@
     ]
   },
   "crawl": {
-    "fetchedAt": "2027-01-01T09:34:52.571Z",
+    "fetchedAt": "2027-01-01T18:02:29.215Z",
     "discoveryMode": "rss-feed",
     "baseUrl": "https://ou.campuslabs.com/engage/",
     "feedUrl": "https://ou.campuslabs.com/engage/events.rss",
